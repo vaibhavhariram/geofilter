@@ -137,12 +137,18 @@ celerybeat.pid
 # Environments
 .env
 .envrc
-.venv
-env/
+.venv/
 venv/
+env/
 ENV/
 env.bak/
 venv.bak/
+
+# Bench artifacts
+bench/artifacts/
+
+# OS
+.DS_Store
 
 # Spyder project settings
 .spyderproject
